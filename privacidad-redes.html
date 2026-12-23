@@ -31,28 +31,31 @@
     <p>Solo cuando la persona responsable del canal conecta una cuenta:</p>
     <ul>
       <li><strong>Página de Facebook:</strong> <code>pages_show_list</code>, <code>pages_read_engagement</code>,
-        <code>pages_manage_posts</code>, <code>publish_video</code>, para elegir la página del canal y publicar sus vídeos.</li>
+        <code>pages_manage_posts</code>, para elegir la página del canal y publicar sus vídeos.</li>
       <li><strong>Instagram</strong> (cuenta profesional vinculada a la página): <code>instagram_basic</code>,
         <code>instagram_content_publish</code>, <code>pages_show_list</code>, <code>pages_read_engagement</code>, para
         identificar la cuenta y publicar Reels del canal.</li>
-      <li><strong>TikTok:</strong> la herramienta no se conecta a la cuenta. Los vídeos los sube una persona en TikTok.</li>
-      <li><strong>X:</strong> <code>tweet.read</code>, <code>tweet.write</code>, <code>users.read</code>,
-        <code>media</code>, <code>offline.access</code>, para identificar la cuenta y publicar vídeos del canal.</li>
+      <li><strong>TikTok y X:</strong> la herramienta no se conecta directamente a estas cuentas. Los vídeos se programan con
+        <a href="https://buffer.com">Buffer</a>, un servicio externo que la persona responsable autoriza en cada red. La
+        herramienta usa una clave de Buffer para enviarle los vídeos del canal y consultar si se publicaron.</li>
     </ul>
 
     <h2>2. Qué datos se guardan y dónde</h2>
-    <p>Los tokens de acceso se guardan solo en el ordenador del canal, en el Administrador de credenciales de Windows.
+    <p>Los tokens de acceso y la clave de Buffer se guardan solo en el ordenador del canal, en el Administrador de credenciales de Windows.
       El nombre e identificador de la cuenta o página conectada y los identificadores de lo publicado se guardan en
       archivos locales de ese ordenador. No tenemos servidores que reciban ni almacenen datos de usuarios, y no se piden
       ni se guardan contraseñas de las redes.</p>
 
     <h2>3. Para qué se usan</h2>
     <p>Únicamente para publicar el contenido del propio canal y comprobar el resultado. No se usan para publicidad, no
-      se crean perfiles, no se venden y no se comparten con terceros. No se leen mensajes privados ni datos de
+      se crean perfiles, no se venden y no se comparten con terceros. Para publicar en TikTok y X, Buffer recibe
+      los vídeos del canal, su texto y su hora de publicación, y los trata según su
+      <a href="https://buffer.com/legal">propia política</a>. No se leen mensajes privados ni datos de
       seguidores.</p>
 
     <h2>4. Cómo retirar el acceso y borrar los datos</h2>
-    <p>Desconectar una cuenta en StoryForge Studio borra su token del ordenador. También se puede retirar el permiso
+    <p>Desconectar una cuenta en StoryForge Studio borra su token del ordenador. Las cuentas de TikTok y X se
+      desconectan también en Buffer. También se puede retirar el permiso
       desde la configuración de cada red (en Facebook e Instagram, «Aplicaciones y sitios web» o «Integraciones
       comerciales»; en TikTok y X, «Aplicaciones conectadas»). Para pedir que se borre cualquier dato, escribe a
       <a href="mailto:cuentosyrelatos999@gmail.com">cuentosyrelatos999@gmail.com</a>.</p>
@@ -64,10 +67,11 @@
     <div class="tarjeta" id="english" lang="en">
       <h2>Social networks privacy (English summary)</h2>
       <p><strong>StoryForge Studio</strong> is a desktop application used only by the channel <strong>El Rincón de los
-        Relatos</strong> on its own computer to publish the channel's own videos to its own Facebook Page, Instagram
-        and X accounts. TikTok videos are uploaded by a person, not by the application. Access tokens are stored only on that computer, in the Windows Credential Manager. We run
+        Relatos</strong> on its own computer to publish the channel's own videos to its own Facebook Page and Instagram
+        account. Videos for TikTok and X are scheduled through Buffer, an external service that receives the channel's
+        videos, their text and their publishing time. Access tokens and the Buffer key are stored only on that computer, in the Windows Credential Manager. We run
         no servers that receive user data. Data is used only to publish and check the channel's own posts; it is not
-        sold, shared or used for advertising.</p>
+        sold, used for advertising or shared with anyone else.</p>
       <p><strong>Data deletion:</strong> disconnecting an account in the application deletes its token. Access can also
         be removed in each network's settings. To request deletion of any data, write to
         <a href="mailto:cuentosyrelatos999@gmail.com">cuentosyrelatos999@gmail.com</a>.</p>
